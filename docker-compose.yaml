@@ -5,4 +5,4 @@ services:
     env_file: .env
     restart: always
     volumes:
-      - ./datos.csv:/opt/datos.csv
+      - ./data:/opt/data

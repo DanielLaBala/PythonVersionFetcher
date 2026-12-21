@@ -1,7 +1,7 @@
 from models.date import Date
 from models.version_data import VersionData
 
-file = "datos.csv"
+file = "data/datos.csv"
 
 versiones = {}
 
