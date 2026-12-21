@@ -10,8 +10,9 @@ load_dotenv()
 repository.load()
 
 token = os.getenv("DISCORD_TOKEN")
+debug_guilds = os.getenv("DEBUG_GUILD")
 
-bot = discord.Bot(debug_guilds=[int(os.getenv("DEBUG_GUILD"))])
+bot = discord.Bot(debug_guilds=[int(debug_guilds)] if debug_guilds else None)
 
 @bot.command(description="Devuelve la información relacionada con la versión seleccionada de Genshin Impact.") 
 async def version(ctx: discord.ApplicationContext, numero: discord.Option(str, "Versión a la que consultar.")):  # type: ignore
