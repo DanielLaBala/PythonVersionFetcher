@@ -4,14 +4,14 @@ from dotenv import load_dotenv
 from datetime import date
 from models.date import Date
 
-import repository 
+import repository as repository 
 
 load_dotenv()
 repository.load()
 
 token = os.getenv("DISCORD_TOKEN")
 
-bot = discord.Bot(debug_guilds=[os.getenv("DEBUG_GUILD")])
+bot = discord.Bot(debug_guilds=[int(os.getenv("DEBUG_GUILD"))])
 
 @bot.command(description="Devuelve la información relacionada con la versión seleccionada de Genshin Impact.") 
 async def version(ctx: discord.ApplicationContext, numero: discord.Option(str, "Versión a la que consultar.")):  # type: ignore

@@ -11,7 +11,7 @@ class Date:
     def __str__(self):
         return f"{self.day} de {nmts(self.month)} del {self.year}"
 
-    def dif(self, date2: Date):
+    def dif(self, date2):
         return (date(int(self.year), int(self.month), int(self.day)) - date(int(date2.year), int(date2.month), int(date2.day))).days * -1
 
     def from_date(self, date: date):

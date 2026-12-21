@@ -1,0 +1,8 @@
+services:
+  python-discord-bot:
+    build: .
+    image: python-version-discord-bot
+    env_file: .env
+    restart: always
+    volumes:
+      - ./datos.csv:/opt/datos.csv
