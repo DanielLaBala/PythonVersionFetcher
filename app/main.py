@@ -17,9 +17,7 @@ bot = discord.Bot()
 
 @bot.slash_command(
         description="Devuelve la información relacionada con la versión seleccionada de Genshin Impact.",
-        integration_types={
-            discord.IntegrationType.user_install
-        }
+        integration_types={discord.IntegrationType.user_install}
     ) 
 async def version(ctx: discord.ApplicationContext, numero: discord.Option(str, "Versión a la que consultar.")):  # type: ignore
     version_data = repository.get(numero)
